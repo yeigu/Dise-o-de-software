@@ -1,0 +1,38 @@
+2025-11-20 12:08:53,849 INFO [launcher] -----------------------------------------------
+2025-11-20 12:08:53,851 INFO [launcher] Start "cstrike.exe"
+2025-11-20 12:08:53,851 INFO [launcher] Version: 2.3.6
+2025-11-20 12:08:53,851 INFO [launcher] Finishing launcher update
+2025-11-20 12:08:53,851 INFO [launcher] Finishing launcher update: nothing to do
+2025-11-20 12:08:53,855 INFO [launcher] Branch: unikovnet
+2025-11-20 12:08:53,932 INFO [launcher] Start the Updater GUI App
+2025-11-20 12:08:54,007 INFO [launcher] Requesting remote config from server
+2025-11-20 12:08:54,596 INFO [launcher] Requesting remote config from server error: Remote config deserialization exception
+2025-11-20 12:08:54,597 INFO [launcher] Restoring from backup
+2025-11-20 12:08:54,597 INFO [launcher]   nothing to do
+2025-11-20 12:08:54,597 INFO [launcher] Clearing backup folder
+2025-11-20 12:08:54,597 INFO [launcher] Requesting file list from server
+2025-11-20 12:08:55,073 INFO [launcher] Gathering files that need to be updated
+2025-11-20 12:08:55,163 INFO [launcher]   nothing to update
+2025-11-20 12:08:55,183 INFO [launcher] Updater GUI App result: RunGame
+2025-11-20 12:08:55,478 INFO [launcher] IEngineAPI::Run
+2025-11-20 12:09:09,946 INFO [launcher] IEngineAPI::Run done
+2025-11-20 12:09:12,934 INFO [launcher] Exit
+2025-11-20 12:46:32,026 INFO [launcher] -----------------------------------------------
+2025-11-20 12:46:32,029 INFO [launcher] Start "cstrike.exe"
+2025-11-20 12:46:32,029 INFO [launcher] Version: 2.3.6
+2025-11-20 12:46:32,029 INFO [launcher] Finishing launcher update
+2025-11-20 12:46:32,029 INFO [launcher] Finishing launcher update: nothing to do
+2025-11-20 12:46:32,029 INFO [launcher] Branch: unikovnet
+2025-11-20 12:46:32,089 INFO [launcher] Start the Updater GUI App
+2025-11-20 12:46:32,100 INFO [launcher] Requesting remote config from server
+2025-11-20 12:46:32,599 INFO [launcher] Requesting remote config from server error: Remote config deserialization exception
+2025-11-20 12:46:32,599 INFO [launcher] Restoring from backup
+2025-11-20 12:46:32,599 INFO [launcher]   nothing to do
+2025-11-20 12:46:32,599 INFO [launcher] Clearing backup folder
+2025-11-20 12:46:32,599 INFO [launcher] Requesting file list from server
+2025-11-20 12:46:33,088 INFO [launcher] Gathering files that need to be updated
+2025-11-20 12:46:33,168 INFO [launcher]   nothing to update
+2025-11-20 12:46:33,219 INFO [launcher] Updater GUI App result: RunGame
+2025-11-20 12:46:33,300 INFO [launcher] IEngineAPI::Run
+2025-11-20 12:56:19,143 INFO [launcher] IEngineAPI::Run done
+2025-11-20 12:56:22,837 INFO [launcher] Exit
